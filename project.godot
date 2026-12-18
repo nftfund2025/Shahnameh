@@ -1,0 +1,6 @@
+config_version=5
+
+[application]
+
+config/name="rostam_relay"
+config/description="Relay server for online matches"
